@@ -16,12 +16,12 @@ const DURACION = 3000;
 // El HTML se genera automáticamente y el total del contador
 // se calcula como la suma de estas ventas.
 const VENDEDORES = [
-    { nombre: "Los Coches La Sabana",                     ventas: 52 },
-    { nombre: "Carlos Alberto Martin",                    ventas: 6  },
-    { nombre: "Andrés Felipe Saavedra Rojas",             ventas: 22  },
-    { nombre: "Isay Duban Laverde Cetina",                ventas: 21  },
+    { nombre: "Los Coches La Sabana",                     ventas: 0 },
+    { nombre: "Carlos Alberto Martin",                    ventas: 0  },
+    { nombre: "Andrés Felipe Saavedra Rojas",             ventas: 0  },
+    { nombre: "Isay Duban Laverde Cetina",                ventas: 0  },
     { nombre: "Victor Julian Ortiz Gamboa",                ventas: 2 },
-    { nombre: "Internos",                                 ventas: 73 } 
+    { nombre: "Internos",                                 ventas: 0 } 
 ];
 
 
